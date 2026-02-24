@@ -8,14 +8,14 @@
 		"skipLibCheck": true,
 		"forceConsistentCasingInFileNames": true,
 		"outDir": "./dist",
-		"rootDir": "./src",
+		"rootDir": ".",
 		"sourceMap": true,
 		"declaration": false,
 		"jsx": "react",
 		"allowJs": true,
 		"resolveJsonModule": true,
-		"types": ["svelte", "vite/client"]
+		"types": ["svelte", "vite/client", "chrome"]
 	},
-	"include": ["src/**/*", "manifest.json"],
+	"include": ["src/**/*", "platform/**/*", "manifest.json"],
 	"exclude": ["node_modules", "dist"]
 }

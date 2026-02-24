@@ -7,7 +7,7 @@
 		"lint:js": "xo",
 		"test": "run-p lint:* build",
 		"dev": "vite dev",
-		"build": "vite build",
+		"build": "rm -rf dist && vite build",
 		"sync": "node dev/update-hidees.js",
 		"zip": "node zip-dist.js"
 	},

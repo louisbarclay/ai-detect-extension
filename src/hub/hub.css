@@ -3,7 +3,5 @@
 @tailwind utilities;
 
 body {
-	width: 320px;
-	margin: 0;
-	padding: 8px;
+	@apply w-full text-base leading-relaxed;
 }

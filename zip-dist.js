@@ -21,8 +21,8 @@ const version = manifest.version;
 // Initialize zip
 const zip = new AdmZip();
 
-// Add dist directory to zip
-zip.addLocalFolder(join(__dirname, "dist"));
+// Add dist directory to zip, excluding .DS_Store files
+zip.addLocalFolder(join(__dirname, "dist"), "", (filename) => !filename.endsWith(".DS_Store"));
 
 // Generate zip file name with version
 const zipFileName = `extension-v${version}.zip`;

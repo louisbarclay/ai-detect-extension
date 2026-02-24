@@ -1,5 +1,5 @@
 import { mount } from "svelte";
-import App from "../components/Options.svelte";
+import App from "../components/Hub.svelte";
 
 const target = document.getElementById("app");
 if (target) {
